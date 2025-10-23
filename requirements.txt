@@ -1,0 +1,2 @@
+jl95terceira_pytools         >=0.14.0
+jl95terceira_pytools_env_git >=0.1.2
